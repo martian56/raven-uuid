@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.0 - 2026-12-14
+
+- CI builds and tests against Raven 3.11.0.
+- `Uuid.parse` measures its input in bytes, matching the byte reads that follow.
+
 ## 0.4.0 - 2026-12-06
 
 - CI builds and tests against Raven 3.9.0.
