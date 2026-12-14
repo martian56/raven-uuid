@@ -122,7 +122,7 @@ impl Uuid {
 
     // Accepts the canonical hyphenated form or a bare 32-hex string.
     fun parse(s: str) -> Result[Uuid, str] {
-        let n = s.length()
+        let n = s.byte_len()
         if n != 32 and n != 36 {
             return Err("expected a canonical or bare UUID")
         }

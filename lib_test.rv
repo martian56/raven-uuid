@@ -73,3 +73,8 @@ fun test_equal_values_have_equal_hashes() {
     assert_true(left.equals(right))
     assert_eq_int(left.hash(), right.hash())
 }
+
+fun test_parse_rejects_non_ascii() {
+    assert_true(Uuid.parse("6ba7b810-9dad-11d1-80b4-00c04fd430cé").is_err())
+    assert_true(Uuid.parse("6ba7b8109dad11d180b400c04fd430cé").is_err())
+}
