@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.0 - 2026-12-15
+
+- CI builds and tests against Raven 3.13.0.
+
 ## 0.6.0 - 2026-12-15
 
 - CI builds and tests against Raven 3.12.0.
