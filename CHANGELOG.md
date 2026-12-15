@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.0 - 2026-12-16
+
+- CI builds and tests against Raven 3.14.0. Parsing already works on ASCII bytes, so the Unicode `is_digit` and `trim` changes do not affect it.
+
 ## 0.7.0 - 2026-12-15
 
 - CI builds and tests against Raven 3.13.0.

@@ -17,7 +17,7 @@ deferred to a future crypto package.
 
 ```toml
 [dependencies]
-"github.com/martian56/raven-uuid" = "v0.7.0"
+"github.com/martian56/raven-uuid" = "v0.8.0"
 ```
 
 ## Usage
